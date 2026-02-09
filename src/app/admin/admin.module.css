@@ -1,0 +1,68 @@
+.adminLayout {
+    display: flex;
+    min-height: 100vh;
+    background: var(--bg-dark);
+}
+
+.mainContent {
+    flex-grow: 1;
+    margin-left: 260px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.topBar {
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 24px;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 0 24px;
+    border-radius: var(--radius-xl);
+    backdrop-filter: blur(10px);
+}
+
+.pageTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-main);
+    font-family: var(--font-outfit);
+}
+
+.userSection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    color: white;
+}
+
+.contentArea {
+    flex-grow: 1;
+}
+
+@media (max-width: 968px) {
+    .mainContent {
+        margin-left: 0;
+    }
+
+    .topBar {
+        margin-left: 60px;
+        /* Space for burger */
+    }
+}

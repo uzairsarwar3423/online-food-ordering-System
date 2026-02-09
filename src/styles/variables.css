@@ -1,0 +1,52 @@
+:root {
+  /* Colors */
+  --primary: #ff4d4d; /* Kinetic Red */
+  --primary-hover: #e60000;
+  --secondary: #ffd700; /* Pizza Gold */
+  --accent: #2ecc71;
+  
+  --bg-dark: #0a0a0b;
+  --bg-card: #151518;
+  --bg-input: #1c1c1f;
+  
+  --text-main: #ffffff;
+  --text-dim: #a0a0a5;
+  --text-muted: #66666e;
+  
+  /* Gradents */
+  --grad-primary: linear-gradient(135deg, #ff4d4d 0%, #ff8c42 100%);
+  --grad-dark: linear-gradient(180deg, rgba(21, 21, 24, 0.8) 0%, rgba(10, 10, 11, 1) 100%);
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  
+  /* Borders & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 20px rgba(255, 77, 77, 0.3);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-slow: 0.4s ease;
+}
+
+[data-theme='light'] {
+  --bg-dark: #f8f9fa;
+  --bg-card: #ffffff;
+  --bg-input: #f1f3f5;
+  --text-main: #1a1a1a;
+  --text-dim: #495057;
+  --text-muted: #adb5bd;
+}

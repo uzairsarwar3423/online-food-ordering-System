@@ -1,0 +1,87 @@
+.section {
+    padding: var(--space-xl) 0;
+    overflow: hidden;
+}
+
+.grid {
+    display: flex;
+    gap: var(--space-md);
+    overflow-x: auto;
+    padding: var(--space-md) var(--space-xs);
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scroll-behavior: smooth;
+    margin: 0 calc(var(--space-md) * -1);
+    /* Negative margin to allow full bleed scroll on mobile */
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+}
+
+.grid::-webkit-scrollbar {
+    display: none;
+}
+
+.categoryCard {
+    min-width: 140px;
+    height: 160px;
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-md);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.categoryCard::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255, 77, 77, 0.1) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.categoryCard:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.categoryCard:hover::before {
+    opacity: 1;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dim);
+    transition: all 0.3s ease;
+    z-index: 1;
+}
+
+.categoryCard:hover .icon {
+    background: var(--primary);
+    color: white;
+    transform: scale(1.1) rotate(-5deg);
+    box-shadow: 0 5px 15px rgba(255, 77, 77, 0.4);
+}
+
+.name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-main);
+    z-index: 1;
+}

@@ -1,0 +1,87 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.03);
+    border: 2px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    padding: 18px 16px;
+    color: var(--text-main);
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.input:focus {
+    border-color: var(--primary);
+    background: rgba(255, 77, 77, 0.02);
+    box-shadow: 0 0 15px rgba(255, 77, 77, 0.1);
+}
+
+.withIcon {
+    padding-left: 48px;
+}
+
+.icon {
+    position: absolute;
+    left: 16px;
+    color: var(--text-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.input:focus+.label,
+.input:not(:placeholder-shown)+.label {
+    top: 0;
+    font-size: 0.75rem;
+    color: var(--primary);
+    background: var(--bg-card);
+    /* Should match container bg */
+    padding: 0 6px;
+    font-weight: 700;
+}
+
+.label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-dim);
+    font-size: 1rem;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+}
+
+.withIcon+.label {
+    left: 48px;
+}
+
+.input:focus~.icon {
+    color: var(--primary);
+}
+
+.errorInput {
+    border-color: #ff4d4d !important;
+}
+
+.errorMessage {
+    font-size: 0.75rem;
+    color: #ff4d4d;
+    font-weight: 600;
+    margin-left: 4px;
+}

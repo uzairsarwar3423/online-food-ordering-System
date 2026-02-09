@@ -1,0 +1,135 @@
+.page {
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-xl);
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.searchWrapper {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    z-index: 10;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-dim);
+    transition: all 0.3s ease;
+}
+
+.searchInput {
+    width: 100%;
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 20px 20px 60px;
+    border-radius: var(--radius-full);
+    color: var(--text-main);
+    font-size: 1.125rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 15px 40px rgba(255, 77, 77, 0.1);
+}
+
+.searchInput:focus+.searchIcon {
+    color: var(--primary);
+}
+
+.filterContainer {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.filterBtn {
+    padding: 10px 24px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-full);
+    color: var(--text-dim);
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.filterBtn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-main);
+    transform: translateY(-2px);
+}
+
+.activeFilter {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+    box-shadow: 0 10px 20px rgba(255, 77, 77, 0.3);
+}
+
+.activeFilter:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.menuGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-xl);
+}
+
+.noResults {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.noResults h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.noResults p {
+    color: var(--text-dim);
+}
+
+@media (max-width: 768px) {
+    .header {
+        margin-bottom: 40px;
+    }
+
+    .filterContainer {
+        gap: 10px;
+        margin-bottom: 40px;
+    }
+
+    .filterBtn {
+        padding: 8px 18px;
+        font-size: 0.8rem;
+    }
+
+    .menuGrid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: var(--space-lg);
+    }
+}

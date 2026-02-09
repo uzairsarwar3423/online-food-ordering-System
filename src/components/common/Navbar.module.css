@@ -1,0 +1,210 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    transition: all var(--transition-fast);
+}
+
+.scrolled {
+    height: 64px;
+    background: rgba(10, 10, 11, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    letter-spacing: -0.5px;
+    font-family: var(--font-outfit);
+}
+
+.logo span {
+    color: var(--text-main);
+}
+
+.logo span span {
+    color: var(--primary);
+}
+
+.navLinks {
+    display: flex;
+    gap: var(--space-xl);
+    align-items: center;
+}
+
+.navLink {
+    font-weight: 600;
+    color: var(--text-dim);
+    transition: var(--transition-fast);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.navLink:hover {
+    color: var(--primary);
+}
+
+.active {
+    color: var(--primary);
+}
+
+.actions {
+    display: flex;
+    gap: var(--space-md);
+    align-items: center;
+}
+
+.iconBtn,
+.cartIcon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-main);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.iconBtn:hover,
+.cartIcon:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.badge {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    background: var(--primary);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--bg-dark);
+    box-shadow: 0 0 10px rgba(255, 77, 77, 0.4);
+}
+
+.userMenuWrapper {
+    position: relative;
+}
+
+.userTrigger {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px 12px 4px 4px;
+    border-radius: var(--radius-full);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.userTrigger:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 77, 77, 0.3);
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.8rem;
+}
+
+.userName {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.userDropdown {
+    position: absolute;
+    top: calc(100% + 15px);
+    right: 0;
+    width: 180px;
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-xl);
+    padding: 10px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 100;
+}
+
+.dropdownItem {
+    padding: 10px 15px;
+    border-radius: var(--radius-md);
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    text-align: left;
+    width: 100%;
+}
+
+.dropdownItem:hover {
+    background: rgba(255, 77, 77, 0.1);
+    color: var(--primary);
+}
+
+.loginBtn {
+    box-shadow: 0 5px 15px rgba(255, 77, 77, 0.2);
+}
+
+.menuToggle {
+    display: none;
+    color: var(--text-main);
+}
+
+@media (max-width: 968px) {
+    .navLinks {
+        display: none;
+    }
+
+    .menuToggle {
+        display: flex;
+    }
+
+    .userName {
+        display: none;
+    }
+}
